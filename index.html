@@ -150,52 +150,56 @@
         </div>
       </div>
     </div>
-    <!-- Deskripsi -->
-    <blockquote>
-      “Mahasiswa aktif yang sedang belajar dan mendalami ilmu Basis Data untuk pengembangan aplikasi nyata.”
-    </blockquote>
-
-    <!-- Postingan Default -->
-    <div id="postList">
-      <div class="post-card">
-        <details>
-          <summary>💫 Apa yang anda harapkan dari MK Basis Data</summary>
-          <p>Saya berharap mata kuliah ini bisa memberikan pemahaman mendalam tentang bagaimana cara menyimpan, mengelola, dan mengolah data dengan baik. Selain itu, saya ingin belajar bagaimana basis data digunakan dalam dunia nyata untuk mendukung berbagai aplikasi. Dengan begitu, saya bisa menguasai teori sekaligus praktik sehingga lebih siap menghadapi dunia kerja.</p>
-        </details>
-      </div>
-      <div class="post-card">
-        <details>
-          <summary>🌟 Apa itu Basis Data</summary>
-          <p>Basis data adalah kumpulan data yang terorganisir dan saling terkait, yang disimpan secara sistematis agar mudah diakses, dikelola, dan diperbarui. Basis data digunakan hampir di semua bidang, mulai dari e-commerce, sistem perbankan, rumah sakit, hingga media sosial. Dengan basis data, informasi yang besar bisa disusun secara rapi, akurat, dan mudah ditemukan kapan saja.</p>
-        </details>
-      </div>
-      </div class="post-card">
-        <details>
-          <summary>🪐 Apa itu Conceptual DB</summary>
-          <p>Conceptual Database adalah representasi abstrak dari struktur data secara keseluruhan. Biasanya digambarkan dengan <em>Entity Relationship Diagram (ERD)</em> untuk menjelaskan hubungan antar entitas tanpa memperhatikan aspek teknis penyimpanan. Model ini berguna agar kita memahami alur informasi dan hubungan data sebelum diimplementasikan ke dalam DBMS.</p>
-        </details>
-      </div>
-      </div class="post-card">
-        <details>
-          <summary>🌙 Apa itu Physical Model</summary>
-          <p>Physical Model adalah implementasi nyata dari conceptual model dalam bentuk struktur penyimpanan pada DBMS. Di tahap ini, tabel, indeks, partisi, serta tipe data sudah didefinisikan dengan detail. Tujuan utama physical model adalah agar basis data bisa berjalan efisien, cepat diakses, dan tetap konsisten sesuai kebutuhan aplikasi.</p>
-         </details>
-      </div>
-    <!-- Form Tambah Postingan -->
-    <div class="new-post">
-      <h3>✍ Buat Postingan Baru</h3>
-      <input type="text" id="postTitle" placeholder="Judul (misal: 🌸 Apa itu SQL)">
-      <textarea id="postContent" rows="4" placeholder="Tulis isi postingan..."></textarea>
-      <button id="addPost">Tambah Postingan</button>
-    </div>
-
     <!-- Sosial Media -->
     <div class="socials">
       <p>📌 Sosial Media & Website:</p>
       <a href="https://www.instagram.com/_imsaaftr" target="_blank">Instagram</a>
       <a href="https://www.ubp.ac.id" target="_blank">Website UBP</a>
     </div>
+  </div> 
+    <!-- Deskripsi -->
+    <blockquote>
+      “Mahasiswa aktif yang sedang belajar dan mendalami ilmu Basis Data untuk pengembangan aplikasi nyata.”
+    </blockquote>
+
+    <!-- Postingan Default -->
+<div id="postList">
+  <div class="post-card">
+    <details>
+      <summary>💫 Apa yang anda harapkan dari MK Basis Data</summary>
+      <p>Saya berharap mata kuliah ini bisa memberikan pemahaman mendalam tentang bagaimana cara menyimpan, mengelola, dan mengolah data dengan baik. Selain itu, saya ingin belajar bagaimana basis data digunakan dalam dunia nyata untuk mendukung berbagai aplikasi. Dengan begitu, saya bisa menguasai teori sekaligus praktik sehingga lebih siap menghadapi dunia kerja.</p>
+    </details>
   </div>
+
+  <div class="post-card">
+    <details>
+      <summary>🌟 Apa itu Basis Data</summary>
+      <p>Basis data adalah kumpulan data yang terorganisir dan saling terkait, yang disimpan secara sistematis agar mudah diakses, dikelola, dan diperbarui. Basis data digunakan hampir di semua bidang, mulai dari e-commerce, sistem perbankan, rumah sakit, hingga media sosial. Dengan basis data, informasi yang besar bisa disusun secara rapi, akurat, dan mudah ditemukan kapan saja.Tanpa basis data, sebuah aplikasi atau sistem informasi akan kesulitan mengatur data dalam jumlah banyak. Dengan basis data, data siswa bisa disimpan dalam tabel khusus, lalu dihubungkan dengan tabel nilai atau tabel mata pelajaran. Hal ini membuat data lebih rapi, konsisten, dan mudah dicari kapan pun diperlukan.</p>
+    </details>
+  </div>
+
+  <div class="post-card">
+    <details>
+      <summary>🪐 Apa itu Conceptual DB</summary>
+      <p>Conceptual Database adalah representasi abstrak dari struktur data secara keseluruhan. Biasanya digambarkan dengan <em>Entity Relationship Diagram (ERD)</em> untuk menjelaskan hubungan antar entitas tanpa memperhatikan aspek teknis penyimpanan. Model ini berguna agar kita memahami alur informasi dan hubungan data sebelum diimplementasikan ke dalam DBMS.Misalnya dalam sistem perpustakaan, kita bisa mengidentifikasi ada entitas Buku, Anggota, dan Peminjaman. Buku memiliki atribut seperti ID_Buku, Judul, dan Pengarang. Anggota memiliki atribut seperti ID_Anggota dan Nama. Peminjaman memiliki atribut seperti ID_Pinjam, Tanggal_Pinjam, dan Tanggal_Kembali. Lalu, hubungan yang terjadi adalah seorang anggota bisa meminjam banyak buku, dan satu buku bisa dipinjam berkali-kali oleh anggota yang berbeda. Model konseptual ini penting karena menjadi “gambaran besar” sebelum masuk ke tahap detail teknis.</p>
+    </details>
+  </div>
+
+  <div class="post-card">
+    <details>
+      <summary>🌙 Apa itu Physical Model</summary>
+      <p>Physical Model adalah implementasi nyata dari conceptual model dalam bentuk struktur penyimpanan pada DBMS. Di tahap ini, tabel, indeks, partisi, serta tipe data sudah didefinisikan dengan detail. Tujuan utama physical model adalah agar basis data bisa berjalan efisien, cepat diakses, dan tetap konsisten sesuai kebutuhan aplikasi.Jadi, physical model inilah yang benar-benar digunakan aplikasi ketika menyimpan dan mengolah data.Sebagai contoh, jika kita merancang sistem perpustakaan, di model konseptual kita hanya tahu ada entitas “Anggota”, “Buku”, dan “Peminjaman”, serta hubungan bahwa seorang anggota bisa meminjam banyak buku. Tapi dalam physical model, semua itu sudah dibuat dalam bentuk tabel nyata di database, misalnya tabel Anggota dengan kolom ID_Anggota, Nama, Alamat, dan No_HP; tabel Buku dengan kolom ID_Buku, Judul, Pengarang, dan Tahun; serta tabel Peminjaman yang memiliki relasi ke dua tabel tadi melalui foreign key. Implementasinya pun ditulis dalam bahasa SQL, sehingga database bisa langsung dijalankan dan digunakan oleh sistem.</p>
+    </details>
+  </div>
+</div>
+
+    <!-- Form Tambah Postingan -->
+    <div class="new-post">
+      <h3>✍ Buat Postingan Baru</h3>
+      <input type="text" id="postTitle" placeholder="Judul (misal: 🌸 Apa itu SQL)">
+      <textarea id="postContent" rows="4" placeholder="Tulis isi postingan..."></textarea>
+      <button id="addPost">Tambah Postingan</button>
+    </div> 
 
   <!-- Script -->
   <script>
@@ -290,4 +294,5 @@
     });
   </script>
 </body>
+
 </html>
